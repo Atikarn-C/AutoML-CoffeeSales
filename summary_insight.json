@@ -1,0 +1,10 @@
+{
+    "best_menu": "Latte",
+    "best_menu_total_revenue": 26875.3,
+    "worst_menu": "Espresso",
+    "best_day_of_week": "Tue",
+    "worst_day_of_week": "Sun",
+    "best_hour": "Not Available (Data is daily)",
+    "worst_hour": "Not Available (Data is daily)",
+    "info": "Hourly analysis is not available due to date format '%Y-%m-%d'."
+}
